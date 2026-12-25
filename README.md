@@ -41,7 +41,7 @@ Your estrogen and progesterone rise and fall in a pattern across the cycle — a
 
 ## 🚀 Live demo
 
-**[▶ Try HerHealth live](https://herhealth-roan.vercel.app)** — no sign-up, just log your first cycle and watch it learn.
+**[▶ Try HerHealth live](https://herhealth-weld.vercel.app/)** — no sign-up, just log your first cycle and watch it learn.
 
 ## 💻 Run it locally
 
